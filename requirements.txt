@@ -1,0 +1,6 @@
+# Runtime dependencies (versions tested together)
+Pyrogram==2.0.106
+TgCrypto==1.2.5          # speeds up MTProto crypto; optional but strongly recommended
+aiosqlite==0.22.1
+cryptography==51.0.1
+python-dotenv==1.2.4
